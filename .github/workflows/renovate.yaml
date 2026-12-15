@@ -8,7 +8,7 @@ on:
 
 jobs:
   renovate:
-    uses: curioswitch/go-build/.github/workflows/export-renovate.yaml@432d6c326402347b1f6ec5875fbdda8d0cedc54d # v0.10.0
+    uses: curioswitch/go-build/.github/workflows/export-renovate.yaml@cec22f577bcb2b4a72fee6a7d88e3c8041cb0f8b # v0.11.0
     with:
       github_app_id: ${{ vars.WASILIBS_APP_ID }}
     secrets:
