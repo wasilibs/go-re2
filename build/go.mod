@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/cli/go-gh/v2 v2.17.1
-	github.com/curioswitch/go-build v0.10.0
+	github.com/curioswitch/go-build v0.12.0
 	github.com/google/go-github v17.0.0+incompatible
 	github.com/goyek/goyek/v3 v3.0.1
 	github.com/goyek/x v0.4.0
@@ -26,7 +26,7 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/thlib/go-timezone-local v0.0.9 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
