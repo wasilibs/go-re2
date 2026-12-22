@@ -21,12 +21,12 @@ jobs:
           - cgo
           - wasm2go
         os:
-          - macos-15
-          - ubuntu-24.04
+          - macos-26
+          - ubuntu-26.04
           - windows-2025
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: curioswitch/go-build/.github/actions/setup-go@432d6c326402347b1f6ec5875fbdda8d0cedc54d # v0.10.0
+      - uses: curioswitch/go-build/.github/actions/setup-go@e151a96f399e0e8b3759eab1a06cd804b78fccab # v0.12.0
 
       - name: setup re2 for cgo (linux)
         if: ${{ startsWith(matrix.os, 'ubuntu-') && matrix.mode == 'cgo' }}
@@ -36,7 +36,7 @@ jobs:
         run: brew install re2
       - name: setup msys2 for cgo (windows)
         if: ${{ startsWith(matrix.os, 'windows-') && matrix.mode == 'cgo' }}
-        uses: msys2/setup-msys2@3c51bf698df1e37b2261f53cb67797b97761185c # v2.34.0
+        uses: msys2/setup-msys2@44f5200f40cc9c28b5d3fdc83540783f92d61f5e # v2.35.0
         with:
           update: true
           # This version of go is not sync with setup-go, but this is probably the best we can do
@@ -74,7 +74,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: curioswitch/go-build/.github/actions/setup-go@432d6c326402347b1f6ec5875fbdda8d0cedc54d # v0.10.0
+      - uses: curioswitch/go-build/.github/actions/setup-go@e151a96f399e0e8b3759eab1a06cd804b78fccab # v0.12.0
 
       - name: Build
         run: go test -c .
